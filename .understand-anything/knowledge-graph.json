@@ -1,0 +1,1198 @@
+{
+  "version": "1.0.0",
+  "project": {
+    "name": "SREye",
+    "languages": [
+      "python",
+      "javascript",
+      "jsx",
+      "html",
+      "css",
+      "json",
+      "yaml",
+      "markdown"
+    ],
+    "frameworks": [
+      "FastAPI",
+      "React",
+      "Tailwind",
+      "Vite",
+      "Celery",
+      "SQLAlchemy"
+    ],
+    "description": "Service-centric API monitoring platform using FastAPI backend, Celery workers, PostgreSQL/TimescaleDB, and a React/Vite dashboard.",
+    "analyzedAt": "2026-05-24T20:20:05Z",
+    "gitCommitHash": "cc1d55b4a4ceed91b3bd739f43bc20823a8a4fd6"
+  },
+  "nodes": [
+    {
+      "id": "file:backend/main.py",
+      "type": "file",
+      "name": "main.py",
+      "summary": "FastAPI application entrypoint that registers routers and configures the backend service.",
+      "tags": [
+        "backend",
+        "source",
+        "code",
+        "fastapi",
+        "backend"
+      ]
+    },
+    {
+      "id": "file:backend/boundaries/http_requestor.py",
+      "type": "file",
+      "name": "http_requestor.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/boundaries/notification_service.py",
+      "type": "file",
+      "name": "notification_service.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/core/cache.py",
+      "type": "file",
+      "name": "cache.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/models/__init__.py",
+      "type": "file",
+      "name": "__init__.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/models/alert.py",
+      "type": "file",
+      "name": "alert.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/models/api_definition.py",
+      "type": "file",
+      "name": "api_definition.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/models/api_endpoint.py",
+      "type": "file",
+      "name": "api_endpoint.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/models/database.py",
+      "type": "file",
+      "name": "database.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/models/metric.py",
+      "type": "file",
+      "name": "metric.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/models/service.py",
+      "type": "file",
+      "name": "service.py",
+      "summary": "Data model representing monitored business services and service metadata.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/models/slo.py",
+      "type": "file",
+      "name": "slo.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/processors/__init__.py",
+      "type": "file",
+      "name": "__init__.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/processors/golden_signals_calc.py",
+      "type": "file",
+      "name": "golden_signals_calc.py",
+      "summary": "Processor that computes the four Golden Signals metrics for service monitoring.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/processors/metric_builder.py",
+      "type": "file",
+      "name": "metric_builder.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/processors/root_cause_analyzer.py",
+      "type": "file",
+      "name": "root_cause_analyzer.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/processors/slo_evaluator.py",
+      "type": "file",
+      "name": "slo_evaluator.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/repositories/__init__.py",
+      "type": "file",
+      "name": "__init__.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/repositories/alert_repository.py",
+      "type": "file",
+      "name": "alert_repository.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/repositories/api_definition_repository.py",
+      "type": "file",
+      "name": "api_definition_repository.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/repositories/api_endpoint_repository.py",
+      "type": "file",
+      "name": "api_endpoint_repository.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/repositories/metric_repository.py",
+      "type": "file",
+      "name": "metric_repository.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/routers/__init__.py",
+      "type": "file",
+      "name": "__init__.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/routers/alerts.py",
+      "type": "file",
+      "name": "alerts.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/routers/apis.py",
+      "type": "file",
+      "name": "apis.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/routers/dashboard.py",
+      "type": "file",
+      "name": "dashboard.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/routers/metrics.py",
+      "type": "file",
+      "name": "metrics.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/routers/services.py",
+      "type": "file",
+      "name": "services.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/workers/__init__.py",
+      "type": "file",
+      "name": "__init__.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/workers/celery_app.py",
+      "type": "file",
+      "name": "celery_app.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/workers/metric_collector.py",
+      "type": "file",
+      "name": "metric_collector.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/workers/scheduler.py",
+      "type": "file",
+      "name": "scheduler.py",
+      "summary": "File in the backend application layer.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:backend/workers/sla_checker.py",
+      "type": "file",
+      "name": "sla_checker.py",
+      "summary": "Celery worker task responsible for SLA evaluation and alert generation.",
+      "tags": [
+        "backend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/index.html",
+      "type": "file",
+      "name": "index.html",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/App.css",
+      "type": "file",
+      "name": "App.css",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/App.jsx",
+      "type": "file",
+      "name": "App.jsx",
+      "summary": "Top-level React component that defines the main dashboard application layout.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/components/alerts/AlertItem.jsx",
+      "type": "file",
+      "name": "AlertItem.jsx",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/components/dashboard/ServiceCard.jsx",
+      "type": "file",
+      "name": "ServiceCard.jsx",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/components/dashboard/StatusBadge.jsx",
+      "type": "file",
+      "name": "StatusBadge.jsx",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/components/layout/Header.jsx",
+      "type": "file",
+      "name": "Header.jsx",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/components/layout/Sidebar.jsx",
+      "type": "file",
+      "name": "Sidebar.jsx",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/components/modals/ServiceModal.jsx",
+      "type": "file",
+      "name": "ServiceModal.jsx",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/components/ui/Badge.jsx",
+      "type": "file",
+      "name": "Badge.jsx",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/components/ui/Card.jsx",
+      "type": "file",
+      "name": "Card.jsx",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/components/ui/Stat.jsx",
+      "type": "file",
+      "name": "Stat.jsx",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/index.css",
+      "type": "file",
+      "name": "index.css",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/lib/api.js",
+      "type": "file",
+      "name": "api.js",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/main.jsx",
+      "type": "file",
+      "name": "main.jsx",
+      "summary": "React application entrypoint that bootstraps the frontend UI.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code",
+        "react",
+        "frontend"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/pages/Alerts.jsx",
+      "type": "file",
+      "name": "Alerts.jsx",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/pages/Apis.jsx",
+      "type": "file",
+      "name": "Apis.jsx",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/pages/Dashboard.jsx",
+      "type": "file",
+      "name": "Dashboard.jsx",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/pages/NewAPI.jsx",
+      "type": "file",
+      "name": "NewAPI.jsx",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/pages/NewService.jsx",
+      "type": "file",
+      "name": "NewService.jsx",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/pages/ServiceDetail.jsx",
+      "type": "file",
+      "name": "ServiceDetail.jsx",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "file:sreye-frontend/src/pages/Services.jsx",
+      "type": "file",
+      "name": "Services.jsx",
+      "summary": "File in the frontend application layer.",
+      "tags": [
+        "sreye-frontend",
+        "source",
+        "code"
+      ]
+    },
+    {
+      "id": "config:docker-compose.yml",
+      "type": "config",
+      "name": "docker-compose.yml",
+      "summary": "Docker Compose configuration for starting the backend, workers, and supporting services.",
+      "tags": [
+        "config",
+        "project"
+      ]
+    },
+    {
+      "id": "config:backend/requirements.txt",
+      "type": "config",
+      "name": "requirements.txt",
+      "summary": "Python dependency manifest for backend and worker services.",
+      "tags": [
+        "config",
+        "python"
+      ]
+    },
+    {
+      "id": "config:sreye-frontend/package.json",
+      "type": "config",
+      "name": "package.json",
+      "summary": "Frontend package manifest listing React, Vite, Tailwind, and build scripts.",
+      "tags": [
+        "config",
+        "project"
+      ]
+    },
+    {
+      "id": "config:sreye-frontend/package-lock.json",
+      "type": "config",
+      "name": "package-lock.json",
+      "summary": "Configuration file used by the project build or runtime environment.",
+      "tags": [
+        "config",
+        "project"
+      ]
+    },
+    {
+      "id": "config:sreye-frontend/eslint.config.js",
+      "type": "config",
+      "name": "eslint.config.js",
+      "summary": "Configuration file used by the project build or runtime environment.",
+      "tags": [
+        "config",
+        "project"
+      ]
+    },
+    {
+      "id": "config:sreye-frontend/postcss.config.js",
+      "type": "config",
+      "name": "postcss.config.js",
+      "summary": "Configuration file used by the project build or runtime environment.",
+      "tags": [
+        "config",
+        "project"
+      ]
+    },
+    {
+      "id": "config:sreye-frontend/tailwind.config.js",
+      "type": "config",
+      "name": "tailwind.config.js",
+      "summary": "Configuration file used by the project build or runtime environment.",
+      "tags": [
+        "config",
+        "project"
+      ]
+    },
+    {
+      "id": "config:sreye-frontend/vite.config.js",
+      "type": "config",
+      "name": "vite.config.js",
+      "summary": "Configuration file used by the project build or runtime environment.",
+      "tags": [
+        "config",
+        "project"
+      ]
+    },
+    {
+      "id": "config:sreye-frontend/src/.env",
+      "type": "config",
+      "name": ".env",
+      "summary": "Configuration file used by the project build or runtime environment.",
+      "tags": [
+        "config",
+        "project"
+      ]
+    },
+    {
+      "id": "service:Dockerfile",
+      "type": "service",
+      "name": "Dockerfile",
+      "summary": "Build definition for the backend Docker image.",
+      "tags": [
+        "docker",
+        "deployment",
+        "container"
+      ]
+    },
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "summary": "Project documentation or README describing architecture and setup.",
+      "tags": [
+        "docs",
+        "documentation"
+      ]
+    },
+    {
+      "id": "document:sreye-frontend/README.md",
+      "type": "document",
+      "name": "README.md",
+      "summary": "Project documentation or README describing architecture and setup.",
+      "tags": [
+        "docs",
+        "documentation"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:backend/main.py",
+      "target": "file:backend/routers/__init__.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/main.py",
+      "target": "file:backend/routers/alerts.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/main.py",
+      "target": "file:backend/routers/apis.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/main.py",
+      "target": "file:backend/routers/dashboard.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/main.py",
+      "target": "file:backend/routers/metrics.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/main.py",
+      "target": "file:backend/routers/services.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/routers/alerts.py",
+      "target": "file:backend/repositories/alert_repository.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/routers/apis.py",
+      "target": "file:backend/repositories/api_definition_repository.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/routers/dashboard.py",
+      "target": "file:backend/repositories/metric_repository.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/routers/metrics.py",
+      "target": "file:backend/repositories/metric_repository.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/routers/services.py",
+      "target": "file:backend/repositories/api_endpoint_repository.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/routers/services.py",
+      "target": "file:backend/repositories/api_definition_repository.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/processors/golden_signals_calc.py",
+      "target": "file:backend/models/metric.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/processors/metric_builder.py",
+      "target": "file:backend/models/metric.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/processors/root_cause_analyzer.py",
+      "target": "file:backend/models/service.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/processors/slo_evaluator.py",
+      "target": "file:backend/models/slo.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/workers/sla_checker.py",
+      "target": "file:backend/processors/slo_evaluator.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/workers/metric_collector.py",
+      "target": "file:backend/processors/golden_signals_calc.py",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/workers/celery_app.py",
+      "target": "file:backend/workers/sla_checker.py",
+      "type": "imports",
+      "weight": 0.6
+    },
+    {
+      "source": "file:backend/workers/celery_app.py",
+      "target": "file:backend/workers/metric_collector.py",
+      "type": "imports",
+      "weight": 0.6
+    },
+    {
+      "source": "file:backend/main.py",
+      "target": "service:Dockerfile",
+      "type": "depends_on",
+      "weight": 0.6
+    },
+    {
+      "source": "file:backend/main.py",
+      "target": "config:docker-compose.yml",
+      "type": "configures",
+      "weight": 0.6
+    },
+    {
+      "source": "file:sreye-frontend/src/main.jsx",
+      "target": "file:sreye-frontend/src/App.jsx",
+      "type": "imports",
+      "weight": 0.8
+    },
+    {
+      "source": "file:sreye-frontend/src/main.jsx",
+      "target": "file:sreye-frontend/src/index.css",
+      "type": "imports",
+      "weight": 0.5
+    },
+    {
+      "source": "file:sreye-frontend/src/App.jsx",
+      "target": "file:sreye-frontend/src/pages/Dashboard.jsx",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/App.jsx",
+      "target": "file:sreye-frontend/src/pages/Alerts.jsx",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/App.jsx",
+      "target": "file:sreye-frontend/src/pages/Services.jsx",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/pages/Alerts.jsx",
+      "target": "file:sreye-frontend/src/components/alerts/AlertItem.jsx",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/pages/Dashboard.jsx",
+      "target": "file:sreye-frontend/src/components/dashboard/ServiceCard.jsx",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/pages/Dashboard.jsx",
+      "target": "file:sreye-frontend/src/components/dashboard/StatusBadge.jsx",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/pages/ServiceDetail.jsx",
+      "target": "file:sreye-frontend/src/components/layout/Header.jsx",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/pages/ServiceDetail.jsx",
+      "target": "file:sreye-frontend/src/components/layout/Sidebar.jsx",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/pages/ServiceDetail.jsx",
+      "target": "file:sreye-frontend/src/components/modals/ServiceModal.jsx",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/pages/Apis.jsx",
+      "target": "file:sreye-frontend/src/lib/api.js",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/pages/Services.jsx",
+      "target": "file:sreye-frontend/src/lib/api.js",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/pages/NewService.jsx",
+      "target": "file:sreye-frontend/src/lib/api.js",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/pages/NewAPI.jsx",
+      "target": "file:sreye-frontend/src/lib/api.js",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/App.jsx",
+      "target": "file:sreye-frontend/src/components/layout/Header.jsx",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/App.jsx",
+      "target": "file:sreye-frontend/src/components/layout/Sidebar.jsx",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/App.jsx",
+      "target": "file:sreye-frontend/src/components/ui/Badge.jsx",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/App.jsx",
+      "target": "file:sreye-frontend/src/components/ui/Card.jsx",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/App.jsx",
+      "target": "file:sreye-frontend/src/components/ui/Stat.jsx",
+      "type": "imports",
+      "weight": 0.7
+    },
+    {
+      "source": "file:sreye-frontend/src/main.jsx",
+      "target": "file:sreye-frontend/index.html",
+      "type": "served_by",
+      "weight": 0.5
+    },
+    {
+      "source": "file:sreye-frontend/src/App.jsx",
+      "target": "config:sreye-frontend/package.json",
+      "type": "depends_on",
+      "weight": 0.6
+    },
+    {
+      "source": "file:sreye-frontend/src/App.jsx",
+      "target": "file:backend/main.py",
+      "type": "depends_on",
+      "weight": 0.5
+    },
+    {
+      "source": "file:backend/models/database.py",
+      "target": "config:docker-compose.yml",
+      "type": "configures",
+      "weight": 0.6
+    },
+    {
+      "source": "file:backend/workers/sla_checker.py",
+      "target": "config:docker-compose.yml",
+      "type": "configures",
+      "weight": 0.6
+    },
+    {
+      "source": "file:backend/workers/metric_collector.py",
+      "target": "config:docker-compose.yml",
+      "type": "configures",
+      "weight": 0.6
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:backend-services",
+      "name": "Backend services",
+      "description": "Python backend logic, API routers, data models, processors, repositories, and worker tasks for SLA monitoring.",
+      "nodeIds": [
+        "file:backend/main.py",
+        "file:backend/boundaries/http_requestor.py",
+        "file:backend/boundaries/notification_service.py",
+        "file:backend/core/cache.py",
+        "file:backend/models/__init__.py",
+        "file:backend/models/alert.py",
+        "file:backend/models/api_definition.py",
+        "file:backend/models/api_endpoint.py",
+        "file:backend/models/database.py",
+        "file:backend/models/metric.py",
+        "file:backend/models/service.py",
+        "file:backend/models/slo.py",
+        "file:backend/processors/__init__.py",
+        "file:backend/processors/golden_signals_calc.py",
+        "file:backend/processors/metric_builder.py",
+        "file:backend/processors/root_cause_analyzer.py",
+        "file:backend/processors/slo_evaluator.py",
+        "file:backend/repositories/__init__.py",
+        "file:backend/repositories/alert_repository.py",
+        "file:backend/repositories/api_definition_repository.py",
+        "file:backend/repositories/api_endpoint_repository.py",
+        "file:backend/repositories/metric_repository.py",
+        "file:backend/routers/__init__.py",
+        "file:backend/routers/alerts.py",
+        "file:backend/routers/apis.py",
+        "file:backend/routers/dashboard.py",
+        "file:backend/routers/metrics.py",
+        "file:backend/routers/services.py",
+        "file:backend/workers/__init__.py",
+        "file:backend/workers/celery_app.py",
+        "file:backend/workers/metric_collector.py",
+        "file:backend/workers/scheduler.py",
+        "file:backend/workers/sla_checker.py",
+        "config:backend/requirements.txt"
+      ]
+    },
+    {
+      "id": "layer:frontend-application",
+      "name": "Frontend application",
+      "description": "React-based dashboard UI and frontend pages used to visualize services, alerts, and API status.",
+      "nodeIds": [
+        "file:sreye-frontend/index.html",
+        "file:sreye-frontend/src/App.css",
+        "file:sreye-frontend/src/App.jsx",
+        "file:sreye-frontend/src/components/alerts/AlertItem.jsx",
+        "file:sreye-frontend/src/components/dashboard/ServiceCard.jsx",
+        "file:sreye-frontend/src/components/dashboard/StatusBadge.jsx",
+        "file:sreye-frontend/src/components/layout/Header.jsx",
+        "file:sreye-frontend/src/components/layout/Sidebar.jsx",
+        "file:sreye-frontend/src/components/modals/ServiceModal.jsx",
+        "file:sreye-frontend/src/components/ui/Badge.jsx",
+        "file:sreye-frontend/src/components/ui/Card.jsx",
+        "file:sreye-frontend/src/components/ui/Stat.jsx",
+        "file:sreye-frontend/src/index.css",
+        "file:sreye-frontend/src/lib/api.js",
+        "file:sreye-frontend/src/main.jsx",
+        "file:sreye-frontend/src/pages/Alerts.jsx",
+        "file:sreye-frontend/src/pages/Apis.jsx",
+        "file:sreye-frontend/src/pages/Dashboard.jsx",
+        "file:sreye-frontend/src/pages/NewAPI.jsx",
+        "file:sreye-frontend/src/pages/NewService.jsx",
+        "file:sreye-frontend/src/pages/ServiceDetail.jsx",
+        "file:sreye-frontend/src/pages/Services.jsx"
+      ]
+    },
+    {
+      "id": "layer:deployment-and-configuration",
+      "name": "Deployment and configuration",
+      "description": "Infrastructure and project configuration files for Docker, package management, and build tooling.",
+      "nodeIds": [
+        "config:docker-compose.yml",
+        "config:sreye-frontend/package.json",
+        "config:sreye-frontend/package-lock.json",
+        "config:sreye-frontend/eslint.config.js",
+        "config:sreye-frontend/postcss.config.js",
+        "config:sreye-frontend/tailwind.config.js",
+        "config:sreye-frontend/vite.config.js",
+        "config:sreye-frontend/src/.env",
+        "service:Dockerfile"
+      ]
+    },
+    {
+      "id": "layer:documentation",
+      "name": "Documentation",
+      "description": "Project documentation and README files that explain setup, architecture, and development flows.",
+      "nodeIds": [
+        "document:README.md",
+        "document:sreye-frontend/README.md"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "Project overview",
+      "description": "Read the main README to understand SREye’s monitoring goals and architectural scope.",
+      "nodeIds": [
+        "document:README.md"
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Backend API and monitoring core",
+      "description": "Explore the FastAPI backend entrypoint, routers, models, and SLA processing code.",
+      "nodeIds": [
+        "file:backend/main.py",
+        "file:backend/routers/alerts.py",
+        "file:backend/processors/slo_evaluator.py",
+        "file:backend/workers/sla_checker.py"
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Frontend dashboard experience",
+      "description": "Review the React UI entrypoint, page components, and API integration layer.",
+      "nodeIds": [
+        "file:sreye-frontend/src/main.jsx",
+        "file:sreye-frontend/src/App.jsx",
+        "file:sreye-frontend/src/pages/Dashboard.jsx",
+        "file:sreye-frontend/src/lib/api.js"
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Worker tasks and data collection",
+      "description": "Inspect Celery worker setup, metric collection, and SLA checking tasks.",
+      "nodeIds": [
+        "file:backend/workers/celery_app.py",
+        "file:backend/workers/metric_collector.py",
+        "file:backend/workers/sla_checker.py"
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Deployment and build configuration",
+      "description": "Check the Dockerfile, Docker Compose settings, and frontend build config for deployment setup.",
+      "nodeIds": [
+        "service:Dockerfile",
+        "config:docker-compose.yml",
+        "config:sreye-frontend/package.json"
+      ]
+    }
+  ]
+}

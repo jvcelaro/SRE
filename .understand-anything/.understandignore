@@ -1,0 +1,9 @@
+# .understandignore — ignore patterns for repository analysis
+# Exclude node_modules, generated frontend copies, and editor metadata.
+node_modules/
+**/sreye-frontend/sreye-frontend/
+.git/
+dist/
+build/
+*.lock
+# Use ! to re-include files if needed.
